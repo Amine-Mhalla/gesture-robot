@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Arduino build output
+build/
+
+# Personal saved routes/drawings (keep the folder)
+pc/routes/*
+!pc/routes/.gitkeep

@@ -1,0 +1,23 @@
+{
+  "serial_port": "COM5",
+  "camera_index": 0,
+  "cm_per_sec": 40.0,
+  "deg_per_sec": 180.0,
+  "trim_left": 1.0,
+  "trim_right": 1.0,
+  "route_speed_pwm": 160,
+  "manual_speed_digit": 7,
+  "turn_angle_deg": 90,
+  "pause_seconds": 30,
+  "canvas_width_px": 900,
+  "canvas_height_px": 600,
+  "floor_width_cm": 450,
+  "straightness_px": 8,
+  "min_turn_deg": 12,
+  "min_segment_cm": 4,
+  "x_mark_max_len_px": 70,
+  "mode_hold_seconds": 1.5,
+  "ok_hold_seconds": 1.0,
+  "fist_hold_seconds": 0.4,
+  "clear_hold_seconds": 3.0
+}
